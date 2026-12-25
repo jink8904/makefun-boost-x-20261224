@@ -68,10 +68,10 @@ console.log("Boost X posts for this round:");
 cleaned.forEach((link, index) => {
   console.log(`${index + 1}. ${link}`);
 });
-console.log(`Progress so far: ${cleaned.length}/4 posts entered in this round.`);
+console.log(`Progress: ${cleaned.length}/4 posts entered in this round.`);
 const slotsLeft = 4 - cleaned.length;
 console.log(
   slotsLeft === 0
-    ? "The entry is full: all four slots are taken."
+    ? "Complete: all 4/4 slots are filled, so this round is ready to submit as a full entry."
     : `Slots still open: ${slotsLeft} of 4 — add the next post when it is ready.`,
 );
