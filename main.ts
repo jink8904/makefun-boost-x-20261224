@@ -68,7 +68,7 @@ console.log("Boost X posts for this round:");
 cleaned.forEach((link, index) => {
   console.log(`${index + 1}. ${link}`);
 });
-console.log(`Progress: ${cleaned.length}/4 posts entered.`);
+console.log(`Progress so far: ${cleaned.length}/4 posts entered in this round.`);
 const slotsLeft = 4 - cleaned.length;
 console.log(
   slotsLeft === 0
