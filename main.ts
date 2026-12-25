@@ -68,10 +68,10 @@ console.log("Boost X posts for this round:");
 cleaned.forEach((link, index) => {
   console.log(`${index + 1}. ${link}`);
 });
-console.log(`Total: ${cleaned.length}`);
+console.log(`Progress: ${cleaned.length}/4 posts entered.`);
 const slotsLeft = 4 - cleaned.length;
 console.log(
   slotsLeft === 0
     ? "The entry is full: all four slots are taken."
-    : `Slots still open: ${slotsLeft} of 4.`,
+    : `Slots still open: ${slotsLeft} of 4 — add the next post when it is ready.`,
 );
